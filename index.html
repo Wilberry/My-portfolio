@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#faf9f8"><title>Design Portfolio — Reference recreation</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preload" href="assets/portrait.webp" as="image" fetchpriority="high"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script defer src="app.js"></script><script defer src="motion.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><div id="progress"></div>
+<header class="header"><a class="brand" href="#home"><span class="brand-mark">A</span><span>Alex Studio</span></a><nav aria-label="Main navigation" id="nav"><a class="active" href="#home">Home</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#people">People</a><a href="#contact">Contact</a></nav><a class="pill talk" href="#contact"><i></i> Let's talk</a><button class="pill menu" aria-expanded="false" aria-controls="nav">Menu</button></header>
+<main id="main">
+<section class="hero" id="home">
+<div class="hero-title" aria-label="Designer"><div id="letters" aria-hidden="true">DESIGNER</div></div>
+<div class="portrait-wrap"><img class="portrait" src="assets/portrait.webp" alt="Illustrative black-and-white portrait" width="980" height="1071"><span class="tag tag-left"><b>✦</b> Figma → React</span><span class="tag tag-right"><i></i> Designing &amp; building</span><span class="tag tag-bottom"><b>◉</b> Concept to code</span></div>
+<div class="intro"><h1>I design it in Figma.<br><span>I ship it in React.</span></h1><p><i></i> Independent product designer &amp; developer</p></div>
+<div class="switch" aria-label="Hero title"><span class="switch-bg"></span><button aria-pressed="true" data-word="DESIGNER"><span>✎</span> Designer</button><button aria-pressed="false" data-word="PORTFOLIO"><span>▧</span> Portfolio</button></div>
+<div class="metrics"><div><strong>6</strong><small>Years of experience*</small></div><div><strong>12</strong><small>Selected projects*</small></div><div><strong>3×</strong><small>Design to delivery*</small></div></div><a href="#work" class="scroll-label">Scroll to explore <span>↓</span></a>
+</section>
+<section id="work" class="work section">
+<div class="work-intro reveal"><div class="eyebrow">01 / SELECTED WORK</div><h2>Selected work<span>.</span></h2><p>Six projects, from the sketch to the screen.</p><div class="work-counter"><span id="workCount">01</span> / 06</div><div id="workNav" class="work-nav"></div></div>
+<div class="work-list" id="workList"></div>
+</section>
+<section id="experience" class="experience section">
+<div class="section-head reveal"><span>02 / EXPERIENCE</span><h2><em>My experience.</em><br>Where I've worked, and what I've shipped.</h2></div>
+<div class="experience-layout reveal">
+<div class="experience-data" aria-live="off">
+ <div class="experience-field"><small>ROLE</small><strong id="experienceRole">Senior Product Designer</strong></div>
+ <div class="experience-field"><small>COMPANY</small><strong id="experienceCompany">Independent design studio</strong></div>
+ <div class="experience-field"><small>PERIOD</small><strong id="experiencePeriod">2024 — Present</strong></div>
+ <div class="experience-field"><small>WHAT I DID</small><p id="experienceSummary">Designing intuitive product experiences from the first sketch to the final interface.</p></div>
+ <div class="experience-field"><small>WHAT I SHIPPED</small><p id="experienceShipped">Responsive experiences, design systems, and functional product prototypes.</p></div>
+</div>
+<div class="connections"><svg viewBox="0 0 300 380" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44 C160 44 140 190 280 190"/><path d="M0 110 C160 110 140 190 280 190"/><path d="M0 180 C160 180 140 190 280 190"/><path d="M0 250 C160 250 140 190 280 190"/><path d="M0 336 C160 336 140 190 280 190"/></svg><div class="node"><img src="assets/portrait.webp" alt="" loading="lazy"></div></div>
+<div class="company-panel"><div class="connector-line"></div><div class="company-choice" id="companyChoice"></div><div class="company-badge" id="companyBadge">↗</div><strong id="companyName">Independent</strong><p id="companyDetail">Product design &amp; frontend engineering</p><span class="company-step" id="companyStep">01 / 06</span></div>
+<div class="experience-controls"><div class="experience-progress" aria-hidden="true"><i id="experienceProgress"></i></div><div id="companyButtons" aria-label="Select experience"></div><div class="experience-arrows"><button id="prevCompany" aria-label="Previous experience">‹</button><button id="nextCompany" aria-label="Next experience">›</button></div></div>
+</div>
+</section>
+<section id="skills" class="skills section">
+<div class="section-head reveal"><span>03 / TOOLKIT</span><h2><em>My toolkit,</em> the tools I design and ship with.</h2></div>
+<div class="orbit-reveal reveal"><div class="orbit" id="orbit"><div class="ring ring-1"></div><div class="ring ring-2"></div><div class="ring ring-3"></div><svg class="radial-spokes" viewBox="0 0 500 500" aria-hidden="true" id="radialSpokes"></svg><div class="orbit-center" role="img" aria-label="16 tools. Zero handoffs."><strong aria-hidden="true">16</strong><span aria-hidden="true">tools. Zero handoffs.</span></div></div><div id="toolDetail" class="tool-detail" aria-live="polite"><div id="toolIcon" class="tool-detail-icon">F</div><div><small id="toolCategory">DESIGN · 01</small><strong id="toolName">Figma</strong><p id="toolText">From the first sketch to a polished design system.</p></div></div></div>
+</section>
+<section id="people" class="people section">
+<div class="section-head reveal"><span>04 / PEOPLE</span><h2>Trusted by teams<br><em>in six cities.</em></h2><p>Good work starts with good people. A little map of connections.</p></div>
+<div class="map-stage reveal" id="mapStage">
+<img class="map" src="assets/world-map.svg" width="1000" height="500" alt="" loading="lazy" aria-hidden="true">
+<svg class="map-links" id="mapLinks" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"></svg><div class="map-pins" id="mapPins"></div><div class="polaroids" id="polaroids"></div></div>
+<p class="concept-note">Illustrative portfolio concept · sample projects, roles and stories</p>
+</section>
+<section id="contact" class="contact section"><div class="contact-content reveal"><div class="mini-portrait"><img src="assets/portrait.webp" alt="" loading="lazy"></div><h2><span>Have something to build?</span><br><em>Let's make it real.</em></h2><div class="contact-actions"><button class="pill contact-btn" id="contactButton">Let's talk</button><button class="pill contact-secondary" id="bookButton">Book a 20 min call</button></div><p>Good design meets thoughtful engineering.</p><div class="contact-links"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Toolkit</a></div></div></section>
+<footer class="footer"><div class="footer-top"><div><span class="small-label">GET IN TOUCH</span><h3>hello@yourdomain.com</h3><p>For collaborations and new ideas.</p></div><div><span class="small-label">EXPLORE</span><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#skills">Toolkit</a></div><div><span class="small-label">CONNECT</span><a href="#people">People</a><a href="#contact">Contact</a><a href="#home">Back to top</a></div></div><div class="footer-name" aria-label="Alex Studio"></div><div class="footer-bottom"><span>© 2026 · Reference concept</span><span>Design inspiration: ux_by_ayush</span><a href="#home">Back to top ↑</a></div></footer>
+</main>
+<dialog id="projectDialog"><button class="close" aria-label="Close case study">×</button><div id="dialogBody"></div></dialog>
+<dialog id="contactDialog"><button class="close" aria-label="Close contact">×</button><div class="contact-dialog"><h2>Let's make it real.</h2><p>This concept's contact details will be added when the portfolio is personalized.</p><button class="pill close-contact">Close</button></div></dialog>
+</body></html>
