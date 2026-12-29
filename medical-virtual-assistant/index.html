@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f2f8f5">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'self'; object-src 'none'">
+<meta name="description" content="AO Care — thoughtful medical virtual assistance for healthcare practices, teams and patients.">
+<title>AO — Medical Virtual Assistant</title>
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" href="assets/fonts/dm-sans-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script defer src="main.js"></script>
+</head>
+<body data-whatsapp="" data-email="">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M7 3.5v4M17 3.5v4M3.5 10h17M8 15l2 2 5-5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM14 3v6h5M9 13h6M9 17h6"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-8 8 9 9 0 0 1-3.4-.7L4 20l1.3-4.5A8 8 0 1 1 20 11.5zM8 12h8M8 9h5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.2 5.7c-2.2-2.2-5.8-1.8-8.2 1-2.4-2.8-6-3.2-8.2-1-2.4 2.4-2.4 6.1.1 8.6L12 22l8.1-7.7c2.5-2.5 2.5-6.2.1-8.6z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m7.6 13.3-2.7 7.5 4.5-1.7 2.6 2.4 2.6-2.4 4.5 1.7-2.7-7.5M9.7 9l1.6 1.6 3-3.2"/></symbol>
+<symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8.5 7V5.5A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5V7M3 13h18M10 13v2h4v-2"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5.5C9 3.5 5 3 3 4.5V19c2-1.5 6-1 9 1 3-2 7-2.5 9-1V4.5c-2-1.5-6-1-9 1zm0 0V20M6.5 8h2.5M15 8h2.5M6.5 12H9M15 12h2.5"/></symbol>
+<symbol id="i-contact" viewBox="0 0 24 24"><path d="M19.5 10.8a7.6 7.6 0 0 1-7.6 7.6 8 8 0 0 1-3.3-.7L4 19l1.1-4.5a7.6 7.6 0 1 1 14.4-3.7zM9 10.5h6M9 13.5h4"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.7 11.8a8.6 8.6 0 0 1-8.5 8.6 8.8 8.8 0 0 1-3.8-.9l-4.8 1.2 1.3-4.6a8.6 8.6 0 1 1 15.8-4.3z"/><path d="M9.1 7.5c.5-.3.9-.1 1.2.6l.7 1.5c.2.4.1.7-.2 1l-.5.6c.7 1.4 1.7 2.4 3.1 3.1l.6-.7c.3-.3.6-.4 1-.2l1.6.8c.4.2.6.5.5.9-.2 1.1-1 1.7-2.2 1.6-3.3-.3-7.1-4.1-7.3-7.4-.1-.8.3-1.5 1.5-1.8z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+</defs></svg>
+<header class="header" id="top">
+<div class="nav-wrap">
+<a class="brand" href="#top" aria-label="AO Care home"><img src="assets/mark.svg" alt="" width="43" height="43"><span><strong>AO<span class="brand-accent">.</span> Care</strong><small>MEDICAL VIRTUAL SUPPORT</small></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
+<nav id="navigation" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#approach">My approach</a><a class="nav-cta" href="#contact">Let's connect</a></nav>
+<div class="reading-progress" aria-hidden="true"></div>
+</div>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-copy">
+<div class="eyebrow enter"><span class="tiny-plus">+</span> Your healthcare support partner</div>
+<h1 class="enter e2" id="hero-title"><span class="hero-primary">More time<br class="hero-desktop-break"> for <span>care.</span></span><span class="hero-secondary">Less time on admin.</span></h1>
+<p class="hero-desc enter e3">Hi, I'm Alex, a medical virtual assistant. I help healthcare teams stay organized and focused on the people who matter most.</p>
+<div class="hero-actions enter e4"><a class="button primary" href="#contact"><svg><use href="#i-mail"/></svg>Let's work together</a><a class="button secondary" href="#services">Explore my services</a></div>
+<div class="hero-note enter e4"><span class="hero-note-icon"><svg><use href="#i-lock"/></svg></span><span>Thoughtful support. Patient-centered mindset.</span></div>
+</div>
+<div class="visual enter e3" aria-label="AO medical identity and profile">
+<div class="visual-frame">
+<div class="portrait"><img src="assets/profile.webp" alt="Illustrative portrait of a medical virtual assistant"><div class="portrait-gradient"></div><div class="profile-caption"><span>ILLUSTRATIVE PROFILE</span><strong>Alex O.</strong><small>Healthcare administration &amp; support</small></div></div>
+<div class="cross cross-top" aria-hidden="true">+</div><div class="cross cross-bottom" aria-hidden="true">+</div>
+<div class="brand-illustration" aria-hidden="true">
+<svg viewBox="0 0 600 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#9baead" stroke-opacity=".27" stroke-width="1"/></pattern><linearGradient id="tube" x1="95" y1="35" x2="220" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#afc9ca"/><stop offset=".46" stop-color="#468084"/><stop offset="1" stop-color="#183b45"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#244b4a" flood-opacity=".16"/></filter></defs>
+<rect x="242" y="291" width="272" height="147" rx="8" fill="url(#grid)"/>
+<path class="steth-line" d="M100 40 C99 91 141 116 162 162 M221 40C220 92 185 121 162 162" stroke="url(#tube)" stroke-width="10" stroke-linecap="round"/>
+<circle cx="100" cy="38" r="11" fill="#234951"/><circle cx="221" cy="38" r="11" fill="#234951"/>
+<rect x="148" y="156" width="28" height="22" rx="7" fill="#244c52"/>
+<path class="steth-line" d="M162 177C157 223 54 220 49 278C45 313 70 333 94 343" stroke="url(#tube)" stroke-width="14" stroke-linecap="round"/>
+<circle cx="122" cy="361" r="79" fill="#b7d0cc" filter="url(#shadow)"/>
+<circle cx="122" cy="361" r="68" fill="#173e46" stroke="#264e54" stroke-width="5"/>
+<circle cx="122" cy="361" r="59" stroke="#527b76" stroke-opacity=".55" stroke-width="1"/>
+<text x="122" y="375" fill="#f5fbfa" font-size="42" text-anchor="middle" font-weight="700" font-family="Arial,sans-serif" letter-spacing="-2">AO</text>
+<path class="pulse-path" d="M199 361H264L277 347L290 361H311L323 385L341 309L357 408L374 361H410C420 340 434 340 445 361H478" stroke="#d76073" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle class="heart-halo" cx="522" cy="361" r="48" fill="#f5dadd"/>
+<circle cx="522" cy="361" r="43" fill="#fbe8e9"/>
+<path class="heart-beat" d="M522 381C515 374 496 364 500 351C503 340 516 340 522 350C529 340 541 340 544 351C548 364 529 374 522 381Z" fill="#cf6578"/>
+</svg>
+</div>
+<div class="floating-card"><span class="floating-icon"><svg><use href="#i-cal"/></svg></span><span><strong>Calm, organized care</strong><small>One detail at a time.</small></span></div>
+</div>
+<div class="visual-foot"><span><svg aria-hidden="true"><use href="#i-heart"/></svg> Designed around your practice</span><span>AO / PERSONAL PORTFOLIO</span></div>
+</div>
+</section>
+<section class="values" aria-label="Working values"><div class="wrap values-grid">
+<div><svg><use href="#i-heart"/></svg><span>Human-first communication</span></div>
+<div><svg><use href="#i-lock"/></svg><span>Discretion &amp; reliability</span></div>
+<div><svg><use href="#i-cal"/></svg><span>Organized workflows</span></div>
+</div></section>
+<section class="section wrap about" id="about">
+<div class="about-art reveal">
+<div class="about-art-top"><span class="mini-pill"><span class="tiny-plus">+</span> BEHIND THE PRACTICE</span><div class="small-grid"></div></div>
+<div class="about-logo"><img src="assets/mark.svg" alt="AO stethoscope and heartbeat logo"></div>
+<h3>Care extends beyond<br>the consultation.</h3>
+<p>Thoughtful support for the work that makes care possible.</p>
+<div class="about-band"><svg><use href="#i-heart"/></svg> A little more breathing room.</div>
+<svg class="about-ecg" viewBox="0 0 380 93" fill="none" aria-hidden="true"><path d="M0 48h94l12-13 15 13h28l13 28 19-70 20 82 15-40h56c13-18 27-18 40 0h67" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+<div class="about-copy reveal">
+<div class="eyebrow"><span class="tiny-plus">+</span> A little about me</div>
+<h2>Rooted in care.<br><span>Driven by detail.</span></h2>
+<p>I’m Alex O., a medical virtual assistant who believes that a well-supported practice creates a better experience for everyone. My goal is to simplify day-to-day administrative work while bringing warmth, clarity and structure to each interaction.</p>
+<p>From scheduling and patient communication to documentation support, I work alongside your team to help keep the small but important things moving.</p>
+<div class="mini-checks"><span><svg><use href="#i-check"/></svg> Detail-oriented</span><span><svg><use href="#i-check"/></svg> Proactive communication</span><span><svg><use href="#i-check"/></svg> Respect for confidentiality</span></div>
+</div>
+</section>
+<section class="section services-bg" id="services"><div class="wrap">
+<div class="section-head reveal"><div><div class="eyebrow"><span class="tiny-plus">+</span> How I can help</div><h2>Support that feels<br><span>like part of your team.</span></h2></div><p>Flexible administrative assistance tailored to the day-to-day needs of healthcare professionals.</p></div>
+<div class="service-grid">
+<article class="service reveal"><span class="service-icon mint"><svg><use href="#i-cal"/></svg></span><h3>Scheduling &amp; appointment coordination</h3><p>Keep calendars clear, prepare reminders and help coordinate appointments so each day starts a little smoother.</p><ul><li>Calendar organization</li><li>Appointment reminders</li><li>Follow-up coordination</li></ul></article>
+<article class="service reveal"><span class="service-icon blush"><svg><use href="#i-chat"/></svg></span><h3>Patient communications</h3><p>Bring a calm, professional voice to routine administrative inquiries and help direct clinical concerns to the right team.</p><ul><li>Inbox and message support</li><li>Patient intake assistance</li><li>Non-clinical follow-ups</li></ul></article>
+<article class="service reveal"><span class="service-icon blue"><svg><use href="#i-doc"/></svg></span><h3>Medical administrative support</h3><p>Help keep practice paperwork organized, with careful attention to approved processes and authorized access.</p><ul><li>Document organization</li><li>Practice workflow support</li><li>Administrative task tracking</li></ul></article>
+</div>
+<p class="scope-note reveal"><svg><use href="#i-lock"/></svg> Administrative assistance only. Clinical decisions remain with licensed healthcare professionals.</p>
+</div></section>
+<section class="section wrap experience" id="experience" aria-labelledby="experience-title">
+  <div class="career-intro reveal">
+    <div class="eyebrow"><span class="tiny-plus">+</span> Professional experience</div>
+    <h2 id="experience-title">A career shaped<br>around <span>care.</span></h2>
+    <p>Making the administrative side of healthcare simpler, more dependable and more personal.</p>
+    <div class="career-focus">
+      <div class="focus-top"><span class="focus-icon"><svg><use href="#i-case"/></svg></span><span class="sample-label">Core strengths</span></div>
+      <h3>My working strengths</h3>
+      <div class="focus-line"><svg><use href="#i-check"/></svg> Clear, timely communication</div>
+      <div class="focus-line"><svg><use href="#i-check"/></svg> Consistent administrative follow-through</div>
+      <div class="focus-line"><svg><use href="#i-check"/></svg> Respect for practice protocols</div>
+      <svg class="focus-wave" viewBox="0 0 270 70" fill="none" aria-hidden="true"><path d="M0 36H67l11-12 13 12h18l9 17 14-46 14 59 10-30h39c13-17 25-17 38 0h37" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+  <div class="career-detail">
+    <div class="career-detail-heading reveal"><h3>Areas of practice support</h3><p>Organized around the needs of patients and healthcare teams.</p></div>
+    <ol class="career-timeline" aria-label="Areas of professional support">
+      <li class="timeline-entry reveal"><span class="timeline-node" aria-hidden="true"><svg><use href="#i-case"/></svg></span><article>
+        <div class="career-meta"><span>Practice operations</span></div>
+        <h3>Virtual medical administration</h3>
+        <p>Reliable day-to-day administrative support that helps keep the practice organized.</p>
+        <ul><li>Coordinate appointments and routine administrative follow-ups.</li><li>Organize task queues and communicate updates to the practice team.</li></ul>
+        <div class="career-tags"><span>Scheduling</span><span>Practice support</span></div>
+      </article></li>
+      <li class="timeline-entry reveal"><span class="timeline-node" aria-hidden="true"><svg><use href="#i-chat"/></svg></span><article>
+        <div class="career-meta"><span>Patient experience</span></div>
+        <h3>Patient service coordination</h3>
+        <p>A welcoming, responsive approach to routine patient communication and intake.</p>
+        <ul><li>Help coordinate intake and non-clinical inquiries.</li><li>Escalate requests according to agreed team procedures.</li></ul>
+        <div class="career-tags"><span>Patient communication</span><span>Intake support</span></div>
+      </article></li>
+      <li class="timeline-entry reveal"><span class="timeline-node" aria-hidden="true"><svg><use href="#i-doc"/></svg></span><article>
+        <div class="career-meta"><span>Administrative operations</span></div>
+        <h3>Administrative support</h3>
+        <p>Clear, organized records, calendars and shared workflows that help the team stay aligned.</p>
+        <ul><li>Prepare organized documents from approved information.</li><li>Maintain clear handoffs and track outstanding administrative tasks.</li></ul>
+        <div class="career-tags"><span>Documentation</span><span>Workflow coordination</span></div>
+      </article></li>
+    </ol>
+    <p class="career-footnote reveal">Individual employment history and dates will be added once confirmed.</p>
+  </div>
+</section>
+<section class="section credentials-bg" id="certifications" aria-labelledby="credentials-title"><div class="wrap">
+  <div class="section-head reveal"><div><div class="eyebrow"><span class="tiny-plus">+</span> Certifications &amp; training</div><h2 id="credentials-title">Learning that<br><span>supports better care.</span></h2></div><p>Professional development focused on healthcare administration, patient confidentiality and effective remote support.</p></div>
+  <div class="credentials-grid">
+    <article class="credential reveal"><div class="credential-visual palette-mint"><div class="credential-pattern"></div><div class="certificate-paper"><span class="certificate-mark"><svg><use href="#i-award"/></svg></span><span class="cert-lines"><i></i><i></i><i></i></span><span class="cert-sign"></span></div></div><div class="credential-body"><span class="sample-label">Healthcare operations</span><h3>Medical administration</h3><p>Healthcare support, documentation, appointment coordination and the daily needs of a medical practice.</p></div></article>
+    <article class="credential reveal"><div class="credential-visual palette-rose"><div class="credential-pattern"></div><div class="certificate-paper"><span class="certificate-mark"><svg><use href="#i-lock"/></svg></span><span class="cert-lines"><i></i><i></i><i></i></span><span class="cert-sign"></span></div></div><div class="credential-body"><span class="sample-label">Confidentiality</span><h3>Privacy &amp; data handling</h3><p>Responsible information handling, patient confidentiality and sound administrative practices.</p></div></article>
+    <article class="credential reveal"><div class="credential-visual palette-blue"><div class="credential-pattern"></div><div class="certificate-paper"><span class="certificate-mark"><svg><use href="#i-cal"/></svg></span><span class="cert-lines"><i></i><i></i><i></i></span><span class="cert-sign"></span></div></div><div class="credential-body"><span class="sample-label">Digital workflows</span><h3>Virtual assistance &amp; tools</h3><p>Effective remote collaboration, digital organization and reliable administrative workflows.</p></div></article>
+  </div>
+  <div class="credentials-note reveal"><svg><use href="#i-lock"/></svg><p>Training focus areas are shown above. Verified qualifications and certificate details will be listed once confirmed.</p></div>
+</div></section>
+<section class="section wrap approach" id="approach">
+<div class="section-head reveal"><div><div class="eyebrow"><span class="tiny-plus">+</span> Working together</div><h2>Simple steps.<br><span>Seamless support.</span></h2></div><p>Start small, agree on what matters, and create a routine that fits the way your practice works.</p></div>
+<div class="steps" aria-label="Three steps to work together">
+<article class="step reveal"><div class="step-tag"><svg><use href="#i-chat"/></svg><span>Step 1 · Connect</span></div><h3>Let's understand your needs</h3><p>Talk through your routine, priorities and the administrative tasks taking up your time.</p></article>
+<article class="step reveal"><div class="step-tag"><svg><use href="#i-doc"/></svg><span>Step 2 · Align</span></div><h3>Make a plan together</h3><p>Agree on scope, communication preferences, tools and access before work begins.</p></article>
+<article class="step reveal"><div class="step-tag"><svg><use href="#i-check"/></svg><span>Step 3 · Support</span></div><h3>Build a reliable rhythm</h3><p>Keep tasks organized, share updates and refine our workflow as your needs evolve.</p></article>
+</div>
+</section>
+<section class="contact" id="contact"><div class="wrap contact-inner reveal">
+<div class="contact-copy"><div class="eyebrow"><span class="tiny-plus">+</span> Let's make care easier</div><h2>Your next chapter<br>starts <span>here.</span></h2><p>Looking for a little more room to focus on patient care? Tell me what your practice needs.</p><div class="contact-pulse" aria-hidden="true"><svg viewBox="0 0 290 68" fill="none"><path d="M2 35h75l9-9 12 9h15l10 19 15-47 12 57 11-29h28c11-12 23-12 35 0h64" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><small>Direct contact details are being finalized. In the meantime, prepare an inquiry using the form.</small></div>
+<form id="contact-form" class="contact-form" method="post" action="#contact"><h3>Tell me a bit about your practice</h3><p>Prepare a message locally to discuss your practice needs. Do not include patient information. No inquiry is sent from this form.</p><div id="contact-channel" class="contact-channel" role="status" tabindex="-1" hidden></div><noscript><p role="status">Enable JavaScript to prepare an inquiry locally.</p></noscript><div class="form-row"><label>Your name<input disabled data-field="name" autocomplete="name" required placeholder="Alex Morgan"></label><label>Email<input disabled data-field="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div><label>What can I help with?<select disabled data-field="service" required><option value="">Select a service</option><option>Scheduling &amp; appointments</option><option>Patient communications</option><option>Medical administration</option><option>Something else</option></select></label><label>Tell me more<textarea disabled data-field="message" required rows="4" placeholder="Describe your administrative needs (no patient information)."></textarea></label><button class="button primary" type="submit" disabled>Prepare inquiry <svg><use href="#i-mail"/></svg></button><div id="form-status" role="status" tabindex="-1" hidden></div><button type="button" id="copy-inquiry" class="button secondary" hidden>Copy inquiry</button></form>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="39" height="39"><span><strong>AO<span class="brand-accent">.</span> Care</strong><small>MEDICAL VIRTUAL SUPPORT</small></span></a><p>Designed with care, for care.</p><nav class="footer-links" aria-label="Footer navigation"><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><span>© 2026 AO Care · Profile details to be confirmed</span></div></footer>
+<aside class="quick-contact" aria-label="Quick contact">
+  <button class="contact-fab" type="button" aria-label="Open contact options" aria-expanded="false" aria-controls="quick-contact-panel">
+    <svg aria-hidden="true" class="fab-chat"><use href="#i-contact"/></svg><svg aria-hidden="true" class="fab-close"><use href="#i-close"/></svg>
+  </button>
+  <div class="quick-contact-panel" id="quick-contact-panel" hidden>
+    <div class="quick-panel-head"><span class="quick-brand"><img src="assets/mark.svg" alt="" width="37" height="37"></span><div><strong>Let's connect</strong><small>Choose a contact method</small></div></div>
+    <div class="quick-options">
+      <button class="quick-option" type="button" data-contact-channel="whatsapp"><span class="quick-option-icon whatsapp"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span><span><strong>WhatsApp</strong><small>Start a conversation</small></span></button>
+      <button class="quick-option" type="button" data-contact-channel="email"><span class="quick-option-icon email"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><strong>Email</strong><small>Prepare an inquiry</small></span></button>
+    </div>
+    <p class="quick-demo-note" id="quick-demo-note">Direct contact details are being finalized.</p>
+  </div>
+</aside>
+</body>
+</html>
