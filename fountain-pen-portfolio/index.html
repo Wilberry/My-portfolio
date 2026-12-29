@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Independent motion study inspired by ux_by_ayush, Instagram reel DhKGYBlh4tf. Illustrative content and original artwork. -->
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive ink-led portfolio design study."><title>Ink — A portfolio written by hand</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect rx='11' width='48' height='48' fill='%2321284b'/%3E%3Cpath d='M11 36L21 13l14-5-4 14-20 14zm10-13 9-9' stroke='%23e1c997' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script src="pen-model.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header class="nav">
+<a href="#home" class="wordmark" aria-label="Home">ink<span>.</span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i></i><i></i></button>
+<nav id="nav-links" aria-label="Main navigation"><a href="#about">About</a><a href="#journey">Journey</a><a href="#process">Process</a><a href="#work">Work</a><a href="#tools">Tools</a><a href="#contact">Contact</a><a class="nav-cta" href="#contact">Let's talk</a></nav>
+</header>
+<main id="paper">
+<svg id="ink-route" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g id="ink-paths"></g></svg>
+<section class="hero page" id="home" aria-labelledby="hero-label">
+<div class="hero-content">
+<p class="intro">hi, I'm Alex!</p>
+<h1 id="hero-label" class="signature">
+<span class="visually-hidden">Portfolio</span>
+<svg id="signature-svg" viewBox="0 0 568 224" aria-hidden="true">
+<g id="signature-strokes" fill="none" stroke="#20284f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.1" d="M19 132 C31 124 49 100 65 78 C53 105 25 173 14 197 C5 218 5 197 16 168 C29 133 48 92 66 102 C85 115 62 148 45 146 C35 145 39 138 49 138 C68 138 82 126 93 116"/>
+<path stroke-width="3.8" d="M93 116 C112 88 134 92 130 115 C126 136 111 150 96 145 C81 141 85 114 105 100 C113 94 128 95 132 107 C140 113 151 104 158 98"/>
+<path stroke-width="3.4" d="M158 98 C150 118 145 133 139 145 C157 124 163 99 176 98 C185 96 187 102 181 109 C174 116 182 117 194 109 C202 101 208 86 213 72"/>
+<path stroke-width="4.1" d="M213 72 C205 93 188 131 191 142 C195 154 209 139 224 122 C238 105 247 82 258 58"/>
+<path stroke-width="2.4" d="M192 96 C208 93 221 94 233 94"/>
+<path stroke-width="4" d="M258 58 C270 27 287 10 292 28 C298 47 267 75 246 108 C229 137 215 178 203 196 C190 215 177 211 185 190 C196 161 222 147 250 128 C264 119 272 109 281 101"/>
+<path stroke-width="2.3" d="M226 104 C244 100 257 98 269 100"/>
+<path stroke-width="3.8" d="M281 101 C298 87 315 96 310 117 C305 139 288 151 275 144 C260 138 272 111 289 101 C300 95 312 100 312 111 C319 115 332 111 340 99"/>
+<path stroke-width="4.4" d="M340 99 C360 74 386 30 385 16 C384 -1 369 9 356 28 C338 55 310 122 319 140 C326 154 344 137 362 117 C373 105 381 99 389 99"/>
+<path stroke-width="3.6" d="M389 99 C383 112 370 133 374 141 C379 154 398 139 411 126 C416 122 421 115 427 106"/>
+<path stroke-width="4" d="M394 76 Q395 72 397 71"/>
+<path stroke-width="3.9" d="M427 106 C444 87 461 91 460 110 C459 132 443 149 429 144 C411 138 421 113 439 101 C451 95 461 100 460 113 C469 119 483 107 493 102 C513 94 524 98 521 109"/>
+<path class="flourish" stroke-width="1.5" d="M521 109 C517 154 475 175 382 177 C267 179 154 158 83 171 C38 179 25 176 24 167 C24 157 41 154 58 166 C74 177 68 187 39 197"/>
+</g></svg></h1>
+<div class="hero-copy"><p class="hero-sub">I design products you want to use.</p><p class="lede">Product design &amp; research. Making complex things feel simple, useful and a little more human.</p><div class="hero-actions"><a href="#work" class="button primary">See my work</a><a href="#contact" class="button secondary">Let's talk <span>↗</span></a></div></div>
+<div class="scroll-note"><button type="button" id="draw-toggle" aria-pressed="false">Try the pen</button><a href="#about" id="scroll-link">then scroll. <i>the pen keeps going.</i><b>↓</b></a></div>
+</div><span class="route-anchor" aria-hidden="true"></span>
+<svg id="doodle" aria-hidden="true"></svg>
+</section>
+<section class="page about" id="about"><div class="inner about-grid">
+<div><p class="eyebrow">A little about me</p><h2 class="written">Part designer, part researcher, fully curious.</h2><p class="bodycopy">I'm Alex, a product designer who starts with research and ends with interfaces that quietly work better. I love connecting behavior, systems and design to make everyday experiences feel effortless.</p><div class="tags"><span>UX research</span><span>Product design</span><span>Design systems</span><span>Prototyping</span><span>Accessibility</span></div></div>
+<aside class="note"><span class="tape"></span><h3>so far...</h3><dl><div><dt>01</dt><dd>Always start with a question.</dd></div><div><dt>02</dt><dd>Make the complicated feel simple.</dd></div><div><dt>03</dt><dd>Keep the human in the loop.</dd></div></dl><p class="note-sign">— a little reminder</p></aside>
+</div></section>
+<section class="page journey" id="journey"><div class="inner"><p class="eyebrow">The journey</p><h2 class="written">Where I've been so far.</h2><div class="timeline">
+<article><span class="year">2026</span><div><h3>Design &amp; Product Research</h3><p>Exploration and product strategy</p></div><p>Connecting customer insights with clear, thoughtful product decisions.</p></article>
+<article><span class="year">2025</span><div><h3>Product Designer</h3><p>Digital product concepts</p></div><p>Designing expressive, accessible and coherent user journeys.</p></article>
+<article><span class="year">2021</span><div><h3>Foundations</h3><p>Creative technology</p></div><p>Studying the intersection of people, systems and visual craft.</p></article>
+</div></div></section>
+<section class="page process" id="process"><div class="inner"><p class="eyebrow">The way I work</p><h2 class="written">Listen, sketch, build, ship.</h2><div class="steps">
+<article><span class="step">1</span><h3>Listen</h3><p>Ask better questions and get closer to the people we design for.</p></article>
+<article><span class="step">2</span><h3>Sketch</h3><p>Explore ideas openly. Make rough things before making them refined.</p></article>
+<article><span class="step">3</span><h3>Build</h3><p>Bring the good ideas to life with considerate details and prototypes.</p></article>
+<article><span class="step">4</span><h3>Ship</h3><p>Test, learn, iterate and leave things a little better than before.</p></article>
+</div></div></section>
+<section class="page work" id="work"><div class="inner work-inner"><p class="eyebrow">Selected work</p><h2 class="written">Things I've designed.</h2><div class="work-rail" aria-label="Selected work carousel"><div class="card-stage" id="card-stage">
+<button class="case" data-case="0"><span class="tape"></span><div class="case-art bookings"><span class="art-badge">CASE STUDY</span><div class="little-ui"><i></i><i></i><i></i><i></i></div></div><h3>Reservations, rebuilt</h3><p>A calmer way to manage stays, schedules and reservations.</p><span class="case-link">View project ↗</span></button>
+<button class="case" data-case="1"><span class="tape"></span><div class="case-art concierge"><span class="art-badge">AI CONCEPT</span><div class="bubbles"><i></i><i></i><i></i><i></i></div></div><h3>AI concierge</h3><p>A little more human support, right when it matters.</p><span class="case-link">View project ↗</span></button>
+<button class="case" data-case="2"><span class="tape"></span><div class="case-art calculator"><span class="art-badge">FINTECH</span><span class="money">₹4,850</span><div class="range"><i></i></div><small>Estimate • monthly</small></div><h3>Smart rate calculator</h3><p>Making a complicated decision feel surprisingly simple.</p><span class="case-link">View project ↗</span></button>
+<button class="case" data-case="3"><span class="tape"></span><div class="case-art dashboard"><span class="art-badge">PRODUCT</span><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div><h3>Everyday insights</h3><p>Turn a pile of information into a clear next step.</p><span class="case-link">View project ↗</span></button>
+</div><div class="rail-controls"><button id="prev" aria-label="Previous project">‹</button><span id="work-count" aria-live="polite">01 / 04</span><button id="next" aria-label="Next project">›</button></div></div></div></section>
+<section class="page tools" id="tools"><div class="inner"><p class="eyebrow">The desk drawer</p><h2 class="written">The tools I write with.</h2><div class="tool-line" aria-label="Toolbox">
+<button class="tool" data-tool="Figma" style="--brand:#282725"><span class="icon figma"><i></i><i></i><i></i><i></i><i></i></span><strong>Figma</strong><small>Design</small></button>
+<button class="tool" data-tool="Framer" style="--brand:#1566ed"><span class="icon">◢</span><strong>Framer</strong><small>Prototype</small></button>
+<button class="tool" data-tool="Claude" style="--brand:#bd6d4d"><span class="icon">✳</span><strong>Claude</strong><small>Ideas</small></button>
+<button class="tool" data-tool="Notion" style="--brand:#242423"><span class="icon">N</span><strong>Notion</strong><small>Notes</small></button>
+<button class="tool" data-tool="Miro" style="--brand:#edbd27"><span class="icon dark">M</span><strong>Miro</strong><small>Mapping</small></button>
+<button class="tool" data-tool="HTML" style="--brand:#e8753b"><span class="icon">&lt;/&gt;</span><strong>HTML</strong><small>Structure</small></button>
+<button class="tool" data-tool="JavaScript" style="--brand:#e8b82e"><span class="icon dark">JS</span><strong>JavaScript</strong><small>Motion</small></button>
+</div><p class="tool-detail" id="tool-detail" aria-live="polite">Good design starts with thinking. The right tools help bring the thought to life.</p></div></section>
+<section class="page contact" id="contact"><div class="inner contact-inner"><p class="eyebrow">One last thing</p><h2 class="written">Let's make something<br>people want to use.</h2><div class="contact-actions"><button class="button primary" id="seal-action">Let's talk about it</button><button id="wax-seal" aria-label="Open contact letter" class="wax-seal"><span>ink.</span></button></div><p class="socials"><button data-contact="Email">Email</button><button data-contact="LinkedIn">LinkedIn</button><button data-contact="GitHub">GitHub</button></p><div class="envelope" id="envelope" hidden><div class="envelope-letter"><p>Dear future collaborator,</p><p>Good things begin with a conversation.</p><button class="button secondary" id="close-letter">Fold letter</button></div></div></div></section>
+<footer><span>© 2026 Ink — a portfolio design study.</span><span>Written with care. <a href="#home">Back to top ↑</a></span></footer>
+</main>
+<div class="pen-position" id="pen" aria-hidden="true"><div class="pen-body"><svg viewBox="0 0 44 220" width="44" height="220" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="bodygrad"><stop stop-color="#070c19"/><stop offset=".23" stop-color="#222d57"/><stop offset=".41" stop-color="#46547f"/><stop offset=".53" stop-color="#26345c"/><stop offset=".78" stop-color="#131b36"/><stop offset="1" stop-color="#070b16"/></linearGradient><linearGradient id="gold"><stop stop-color="#5e4a29"/><stop offset=".25" stop-color="#cfb57d"/><stop offset=".48" stop-color="#f8ecc6"/><stop offset=".69" stop-color="#b19957"/><stop offset="1" stop-color="#51411f"/></linearGradient></defs>
+<path d="M9 12 Q9 1 22 1 Q35 1 35 12 L34 123 Q34 136 29 143 L15 143 Q10 136 10 123Z" fill="url(#bodygrad)" stroke="#11192c" stroke-width=".7"/>
+<path d="M10 17H34 M10 20H34" stroke="url(#gold)" stroke-width="2"/>
+<path d="M10 117H34V121H10Z" fill="url(#gold)"/><path d="M12 131H32L29 166Q27 174 22 177Q17 174 15 166Z" fill="url(#bodygrad)" stroke="#080e20"/>
+<path d="M15 166H29L29 170H15Z" fill="url(#gold)"/>
+<path d="M16 171 C15 186 9 195 22 219 C35 195 29 186 28 171 C24 175 20 175 16 171Z" fill="url(#gold)" stroke="#695b3b" stroke-width=".9"/>
+<path d="M22 194V218" stroke="#423b30" stroke-width=".8"/><circle cx="22" cy="193" r="2.2" fill="#332b1a"/><path d="M18 178Q22 187 26 178 M19 182Q22 188 25 182" stroke="#715d2d" stroke-width=".8" fill="none"/>
+<path d="M13 24Q15 18 18 25V61Q15 63 13 58Z" fill="url(#gold)" opacity=".9"/><path d="M17 30V110" stroke="#dce6ff" opacity=".28" stroke-width="1.4" stroke-linecap="round"/>
+</svg></div></div>
+<dialog id="case-dialog"><button class="dialog-close" aria-label="Close project">×</button><p class="eyebrow">Design concept</p><h2 id="dialog-title"></h2><p id="dialog-copy"></p><button class="button primary dialog-close-secondary">Back to work</button></dialog>
+<noscript><p class="no-script">The portfolio is readable without motion. Enable JavaScript to see the pen write and follow the page.</p></noscript>
+</body></html>
